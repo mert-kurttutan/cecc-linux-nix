@@ -8,10 +8,10 @@
 let
   cfg = config.services.excalibur-control-center;
 
-  version = "0.1.40";
+  version = "0.1.41";
   ceccSource = pkgs.fetchzip {
     url = "https://github.com/mert-kurttutan/cecc-linux/archive/refs/tags/v${version}.tar.gz";
-    sha256 = "0xzl5qf5998hq4viyv8hd8bhaskhzmrc1zx5626scxcraxalh2bs";
+    sha256 = "10l5gixk6q7xzgsssagh5vqzyy7hsy3zwkyfr6qlrckkypb9r43n";
   };
 
   casperWmi = config.boot.kernelPackages.callPackage ./casper-wmi.nix {
