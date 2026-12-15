@@ -13,18 +13,18 @@
 }:
 
 let
-  version = "0.1.41";
-  sourceSha256 = "10l5gixk6q7xzgsssagh5vqzyy7hsy3zwkyfr6qlrckkypb9r43n";
+  version = "0.1.42";
+  sourceSha256 = "0rhi9mzg81hlvs90xpwr9hspq3jjslplk6255aimfwy5l7gjpfna";
 
   releases = {
     x86_64-linux = {
       gui = {
         asset = "excalibur-control-center-gui";
-        sha256 = "1bdcav7fa85fmgq6qxibqiks9m4im0wicahpwxlfy001z3flbkqz";
+        sha256 = "0d5kqb7av0i3bj1q8iwkd53iwhcxvbwifkqyjlvq0jb4ll29cklv";
       };
       cli = {
         asset = "excalibur-control-center-cli";
-        sha256 = "1yl4j579jqb9ljwfypyj07s8ka47l3vkmysdcpl8l5hl3wxblqaw";
+        sha256 = "0la4b4ckgz2plbmznq86a5d9iydxlwxvdd8syy106wz8drv8iavd";
       };
     };
   };
