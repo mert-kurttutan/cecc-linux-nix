@@ -2,6 +2,7 @@
   lib,
   stdenv,
   kernel,
+  kernelModuleMakeFlags,
   src,
 }:
 
@@ -21,7 +22,12 @@ stdenv.mkDerivation {
 
   installPhase = ''
     runHook preInstall
-    install -Dm644 casper-wmi.ko "$out/lib/modules/${kernel.modDirVersion}/extra/casper-wmi.ko"
+    make -C ${kernel.dev}/lib/modules/${kernel.modDirVersion}/build \
+      M=$PWD \
+      ${lib.escapeShellArgs kernelModuleMakeFlags} \
+      INSTALL_MOD_PATH="$out" \
+      INSTALL_MOD_DIR=extra \
+      modules_install
     runHook postInstall
   '';
 
